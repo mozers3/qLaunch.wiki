@@ -1,0 +1,3 @@
+[![GitHub Release](https://img.shields.io/github/release/mozers3/qLaunch.svg)](https://github.com/mozers3/qLaunch/releases/latest)
+[![GitHub Downloads](https://img.shields.io/github/downloads/mozers3/qLaunch/total.svg)](https://github.com/mozers3/qLaunch/releases)
+[![GitHub Commits](https://img.shields.io/github/commits-since/mozers3/qLaunch/latest.svg)](https://github.com/mozers3/qLaunch/compare/main)
